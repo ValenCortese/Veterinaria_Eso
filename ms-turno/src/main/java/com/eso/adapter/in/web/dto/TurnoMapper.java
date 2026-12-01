@@ -3,11 +3,9 @@ package com.eso.adapter.in.web.dto;
 import com.eso.domain.model.EstadoTurno;
 import com.eso.domain.model.Turno;
 
-public final class TurnoMapper {
-    private TurnoMapper() {}
+public class TurnoMapper {
 
     public static Turno toEntity(TurnoRequest request) {
-        if (request == null) return null;
         Turno turno = new Turno();
         turno.setFechaHora(request.getFechaHora());
         turno.setMascotaId(request.getMascotaId());
@@ -18,12 +16,16 @@ public final class TurnoMapper {
     }
 
     public static TurnoResponse toResponse(Turno turno) {
-        if (turno == null) return null;
+        return toResponse(turno, null);
+    }
+
+    public static TurnoResponse toResponse(Turno turno, String nombreDueno) {
         return new TurnoResponse(
                 turno.getId(),
                 turno.getFechaHora(),
                 turno.getMascotaId(),
                 turno.getVeterinarioId(),
+                nombreDueno,
                 turno.getMotivo(),
                 turno.getEstado()
         );

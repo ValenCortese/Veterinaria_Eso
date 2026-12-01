@@ -40,8 +40,7 @@ public class TurnoController {
     })
     @GetMapping("/{id}")
     public ResponseEntity<TurnoResponse> getTurnoById(@PathVariable Long id) {
-        Turno turno = turnoService.findById(id);
-        return ResponseEntity.ok(TurnoMapper.toResponse(turno));
+        return ResponseEntity.ok(turnoService.findById(id));
     }
 
     @Operation(summary = "Busca turnos por ID del veterinario")

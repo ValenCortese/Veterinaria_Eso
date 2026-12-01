@@ -5,6 +5,7 @@ import com.eso.adapter.in.web.dto.MascotaRequest;
 import com.eso.adapter.in.web.dto.MascotaResponse;
 import com.eso.domain.exception.DuplicateResourceException;
 import com.eso.domain.exception.MascotaNotFoundException;
+import com.eso.domain.exception.ValidacionException;
 import com.eso.domain.model.Mascota;
 import com.eso.domain.port.in.MascotaService;
 import com.eso.domain.port.out.MascotaRepositoryPort;
@@ -12,6 +13,8 @@ import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
+import java.time.LocalDate;
+import java.time.temporal.ChronoUnit;
 import java.util.List;
 
 @Service
@@ -30,6 +33,7 @@ public class MascotaServiceImpl implements MascotaService {
     @Override
     @Transactional
     public MascotaResponse save(MascotaRequest mascotaRequest) {
+        validarEdadMinima(mascotaRequest != null ? mascotaRequest.getFechaNacimiento() : null);
         Mascota mascota = MascotaMapper.toEntity(mascotaRequest);
 
         if (mascotaRepository.existsByNombreAndDuenioId(mascota.getNombre(), mascota.getDuenioId())) {
@@ -38,6 +42,16 @@ public class MascotaServiceImpl implements MascotaService {
 
         Mascota mascotaGuardada = mascotaRepository.save(mascota);
         return MascotaMapper.toResponse(mascotaGuardada);
+    }
+
+    private void validarEdadMinima(LocalDate fechaNacimiento) {
+        if (fechaNacimiento == null) {
+            throw new ValidacionException("La fecha de nacimiento es obligatoria");
+        }
+        long diasDeVida = ChronoUnit.DAYS.between(fechaNacimiento, LocalDate.now());
+        if (diasDeVida < 30) {
+            throw new ValidacionException("La mascota debe tener al menos 30 días de vida para ser registrada");
+        }
     }
 
     @Override

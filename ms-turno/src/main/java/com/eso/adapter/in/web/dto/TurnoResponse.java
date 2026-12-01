@@ -4,6 +4,7 @@ import com.eso.domain.model.EstadoTurno;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+
 import java.time.LocalDateTime;
 
 @Data
@@ -14,6 +15,7 @@ public class TurnoResponse {
     private LocalDateTime fechaHora;
     private Long mascotaId;
     private Long veterinarioId;
+    private String nombreDueno;
     private String motivo;
     private EstadoTurno estado;
 }

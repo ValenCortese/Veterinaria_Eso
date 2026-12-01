@@ -29,4 +29,10 @@ public class MascotaFeignAdapter implements MascotaServicePort {
     private boolean fallbackMascota(Long mascotaId, Throwable ex) {
         throw new ServicioNoDisponibleException("El servicio de mascotas no está disponible: " + ex.getMessage());
     }
+
+    @Override
+    public Long obtenerDuenioIdPorMascotaId(Long mascotaId) {
+        var mascota = client.findById(mascotaId);
+        return mascota != null ? mascota.getDuenioId() : null;
+    }
 }

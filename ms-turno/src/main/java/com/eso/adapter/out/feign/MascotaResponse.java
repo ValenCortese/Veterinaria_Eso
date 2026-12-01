@@ -5,5 +5,5 @@ import lombok.Data;
 public class MascotaResponse {
     private Long id;
     private String nombre;
-    private Long duenoId;
+    private Long duenioId;
 }

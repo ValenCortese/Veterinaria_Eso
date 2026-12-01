@@ -1,10 +1,6 @@
 package com.eso.adapter.in.web;
 
-import com.eso.domain.exception.MascotaNotFoundException;
-import com.eso.domain.exception.ServicioNoDisponibleException;
-import com.eso.domain.exception.TurnoNotFoundException;
-import com.eso.domain.exception.TurnoSuperpuestoException;
-import com.eso.domain.exception.VeterinarioNotFoundException;
+import com.eso.domain.exception.*;
 import feign.FeignException;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.http.HttpStatus;
@@ -68,6 +64,12 @@ public class GlobalExceptionHandler {
     public ResponseEntity<ErrorResponse> manejarGenerico(Exception ex,
                                                          HttpServletRequest request) {
         return build(HttpStatus.INTERNAL_SERVER_ERROR, ex.getMessage(), request);
+    }
+
+    @ExceptionHandler(ReglaNegocioException.class)
+    public ResponseEntity<ErrorResponse> manejarReglaNegocio(ReglaNegocioException ex,
+                                                             HttpServletRequest request) {
+        return build(HttpStatus.CONFLICT, ex.getMessage(), request);
     }
 
     private ResponseEntity<ErrorResponse> build(HttpStatus status, String mensaje, HttpServletRequest request) {

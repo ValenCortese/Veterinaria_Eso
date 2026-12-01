@@ -33,4 +33,9 @@ public class TurnoRepositoryAdapter implements TurnoRepositoryPort {
     public boolean existsByVeterinarioIdAndFechaHora(Long veterinarioId, LocalDateTime fechaHora) {
         return jpaRepository.existsByVeterinarioIdAndFechaHora(veterinarioId, fechaHora);
     }
+
+    @Override
+    public int countByVeterinarioIdAndFechaHoraBetween(Long veterinarioId, LocalDateTime inicioDia, LocalDateTime finDia) {
+        return jpaRepository.countByVeterinarioIdAndFechaHoraBetween(veterinarioId, inicioDia, finDia);
+    }
 }

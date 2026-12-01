@@ -9,4 +9,5 @@ public interface TurnoJpaRepository extends JpaRepository<Turno, Long> {
     List<Turno> findByVeterinarioId(Long veterinarioId);
     List<Turno> findByMascotaId(Long mascotaId);
     boolean existsByVeterinarioIdAndFechaHora(Long veterinarioId, LocalDateTime fechaHora);
+    int countByVeterinarioIdAndFechaHoraBetween(Long veterinarioId, LocalDateTime inicioDia, LocalDateTime finDia);
 }

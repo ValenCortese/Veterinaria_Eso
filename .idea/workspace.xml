@@ -5,16 +5,30 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f8ce18b9-ee64-4395-85c7-dc2b7bed489f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/domain/exception/TurnoSuperpuestoException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ms-mascota/src/main/java/com/eso/domain/exception/ValidacionException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/feign/DuenoFeignAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/feign/DuenoFeignClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/feign/DuenoResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/domain/exception/ReglaNegocioException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/domain/port/out/DuenoServicePort.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ms-gateway/src/main/resources/static/auth.html" beforeDir="false" afterPath="$PROJECT_DIR$/ms-gateway/src/main/resources/static/auth.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-server/src/main/resources/config/ms-turno.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/config-server/src/main/resources/config/ms-turno.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-mascota/src/main/java/com/eso/adapter/in/web/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-mascota/src/main/java/com/eso/adapter/in/web/GlobalExceptionHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-mascota/src/main/java/com/eso/application/MascotaServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-mascota/src/main/java/com/eso/application/MascotaServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/in/web/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/in/web/GlobalExceptionHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/in/web/TurnoController.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/in/web/TurnoController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/in/web/dto/TurnoMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/in/web/dto/TurnoMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/in/web/dto/TurnoResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/in/web/dto/TurnoResponse.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/feign/MascotaFeignAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/feign/MascotaFeignAdapter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/feign/VeterinarioFeignAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/feign/VeterinarioFeignAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/feign/MascotaResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/feign/MascotaResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/persistence/TurnoJpaRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/persistence/TurnoJpaRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/persistence/TurnoRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/adapter/out/persistence/TurnoRepositoryAdapter.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/application/TurnoServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/application/TurnoServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/domain/port/in/TurnoService.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/domain/port/in/TurnoService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/domain/port/out/MascotaServicePort.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/domain/port/out/MascotaServicePort.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/domain/port/out/TurnoRepositoryPort.java" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/src/main/java/com/eso/domain/port/out/TurnoRepositoryPort.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ms-turno/target/classes/com/eso/adapter/in/web/GlobalExceptionHandler.class" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/target/classes/com/eso/adapter/in/web/GlobalExceptionHandler.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ms-turno/target/classes/com/eso/adapter/out/feign/MascotaFeignAdapter.class" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/target/classes/com/eso/adapter/out/feign/MascotaFeignAdapter.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ms-turno/target/classes/com/eso/adapter/out/feign/VeterinarioFeignAdapter.class" beforeDir="false" afterPath="$PROJECT_DIR$/ms-turno/target/classes/com/eso/adapter/out/feign/VeterinarioFeignAdapter.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,11 +42,11 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Enum" />
-        <option value="Interface" />
         <option value="HTML File" />
         <option value="Record" />
-        <option value="Class" />
         <option value="Exception" />
+        <option value="Interface" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -57,65 +71,65 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0044603704009656" />
-      <entry key="MS500" value="1.4355784782016614" />
-      <entry key="S2" value="3.128520285470374" />
-      <entry key="S5" value="4.766330857026794" />
-      <entry key="S10" value="5.7136338987218105" />
-      <entry key="S30" value="7.3493395121949385" />
-      <entry key="S60" value="12.95274433065106" />
-      <entry key="M2" value="29.621816594915266" />
-      <entry key="M5" value="80.69440799836373" />
-      <entry key="M10" value="177.64323625333634" />
-      <entry key="M15" value="267.3275092956873" />
-      <entry key="M30" value="451.233598871554" />
-      <entry key="H1" value="658.0203235846667" />
-      <entry key="H2" value="920.1745744180346" />
-      <entry key="H4" value="1264.1292451906222" />
-      <entry key="D1" value="2268.9149813475688" />
-      <entry key="W1" value="2724.469706800016" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000079375535" />
+      <entry key="S30" value="1.0020559043865223" />
+      <entry key="S60" value="1.0524820898450933" />
+      <entry key="M2" value="1.2999748878879152" />
+      <entry key="M5" value="2.0114192274023894" />
+      <entry key="M10" value="6.302141988340342" />
+      <entry key="M15" value="22.387087580741603" />
+      <entry key="M30" value="124.86930514457882" />
+      <entry key="H1" value="349.98256346982674" />
+      <entry key="H2" value="680.257158837897" />
+      <entry key="H4" value="1099.18876086555" />
+      <entry key="D1" value="2249.2845377472963" />
+      <entry key="W1" value="2760.752279603602" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="1.5708634533356877E-108" />
-      <entry key="S60" value="3.2640589527262376E-54" />
-      <entry key="M2" value="5.195354910248786E-27" />
-      <entry key="M5" value="1.1321444928144489E-10" />
-      <entry key="M10" value="3.210636832077776E-5" />
-      <entry key="M15" value="0.0021641135557552054" />
-      <entry key="M30" value="0.16583184622308156" />
-      <entry key="H1" value="1.8859853053352615" />
-      <entry key="H2" value="8.391900179246084" />
-      <entry key="H4" value="24.510419368934734" />
-      <entry key="D1" value="122.12443354828905" />
-      <entry key="W1" value="180.25022677754262" />
+      <entry key="S2" value="2.0382410575543385E-218" />
+      <entry key="S5" value="8.388845930931908E-88" />
+      <entry key="S10" value="2.8963504502963564E-44" />
+      <entry key="S30" value="3.0710274831829368E-15" />
+      <entry key="S60" value="5.541698532506724E-8" />
+      <entry key="M2" value="2.3651456451907597E-4" />
+      <entry key="M5" value="0.05416943418145006" />
+      <entry key="M10" value="0.7498042588185307" />
+      <entry key="M15" value="2.1351979236946668" />
+      <entry key="M30" value="6.553612563102602" />
+      <entry key="H1" value="12.547912553767278" />
+      <entry key="H2" value="21.473551677158405" />
+      <entry key="H4" value="38.596871013525636" />
+      <entry key="D1" value="139.02789037335955" />
+      <entry key="W1" value="200.41106165886242" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7139281124415002" />
-      <entry key="MS500" value="1.3084724526483864" />
-      <entry key="S2" value="2.959239974402295" />
-      <entry key="S5" value="4.555878046116979" />
-      <entry key="S10" value="5.545783907285366" />
-      <entry key="S30" value="7.271280632994508" />
-      <entry key="S60" value="12.909864306053427" />
-      <entry key="M2" value="29.598926230353413" />
-      <entry key="M5" value="80.68442270327276" />
-      <entry key="M10" value="177.63764431314843" />
-      <entry key="M15" value="267.32550953688843" />
-      <entry key="M30" value="451.396477902278" />
-      <entry key="H1" value="659.9027827298108" />
-      <entry key="H2" value="928.5614992973321" />
-      <entry key="H4" value="1288.6328707278785" />
-      <entry key="D1" value="2391.033256609817" />
-      <entry key="W1" value="2904.7186252206343" />
+      <entry key="MS100" value="1.4921089216873429E-9" />
+      <entry key="MS500" value="0.017169597149638748" />
+      <entry key="S2" value="0.36198454309488975" />
+      <entry key="S5" value="0.6660027317786923" />
+      <entry key="S10" value="0.816089911475529" />
+      <entry key="S30" value="0.936496565011649" />
+      <entry key="S60" value="1.018504123831205" />
+      <entry key="M2" value="1.2818011264568876" />
+      <entry key="M5" value="2.056743031921802" />
+      <entry key="M10" value="7.044006664617327" />
+      <entry key="M15" value="24.51249887272868" />
+      <entry key="M30" value="131.41073161646167" />
+      <entry key="H1" value="362.5191315451413" />
+      <entry key="H2" value="701.720917647093" />
+      <entry key="H4" value="1137.7763233659339" />
+      <entry key="D1" value="2388.3057711714127" />
+      <entry key="W1" value="2961.1619394475215" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="ProjectErrors" />
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4,

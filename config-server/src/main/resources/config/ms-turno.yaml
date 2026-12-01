@@ -49,6 +49,14 @@ resilence4j:
         permitted-number-of-calls-in-half-open-state: 3
         register-health-indicator: true
         slidingWindowType: COUNT_BASED
+      ms-duenio:
+        sliding-windows-size: 10
+        minimun-number-of-calls: 5
+        failure-rate-threshold: 50
+        wait-duration-in-open-state: 10s
+        permitted-number-of-calls-in-half-open-state: 3
+        register-health-indicator: true
+        slidingWindowType: COUNT_BASED
       retry:
         instance:
           ms-mascota:

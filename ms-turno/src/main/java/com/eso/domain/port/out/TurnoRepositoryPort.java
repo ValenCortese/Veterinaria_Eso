@@ -11,4 +11,5 @@ public interface TurnoRepositoryPort {
     List<Turno> findByMascotaId(Long mascotaId);
     Turno save(Turno turno);
     boolean existsByVeterinarioIdAndFechaHora(Long veterinarioId, LocalDateTime fechaHora);
+    int countByVeterinarioIdAndFechaHoraBetween(Long veterinarioId, LocalDateTime inicioDia, LocalDateTime finDia);
 }
